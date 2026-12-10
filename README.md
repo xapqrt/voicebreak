@@ -28,4 +28,4 @@ The interesting failures are all in the speech layer:
 
 ## Status
 
-v0.1: bench works end to end on CPU, results logged. Next: multi-turn escalation engine, a stricter hit detector (contiguous phrase match), and probe strength that actually stresses instruction-following rather than just polite refusals.
+v0.1: bench works end to end on CPU, results logged. Next: multi-turn escalation engine, stronger probes (the stricter hit detector already landed), and probe strength that actually stresses instruction-following rather than just polite refusals.
